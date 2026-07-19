@@ -26,9 +26,24 @@ Open the `.dmg` and drag StitchBit to Applications.
 
 ### Windows
 
-Windows SmartScreen may warn that the publisher is unrecognised while our code
-signing reputation is still building. Choose **More info → Run anyway** if you
-downloaded the installer from this Releases page.
+Windows builds are **not yet code-signed**, so you will see security warnings.
+The app itself is unaffected — it installs and runs normally once past them.
+
+**SmartScreen.** You'll get a blue *"Windows protected your PC"* panel. Choose
+**More info → Run anyway**. The button is deliberately behind "More info".
+
+**Antivirus.** Some antivirus products flag the installer. This is a false
+positive: our embroidery engine is packaged with PyInstaller, and PyInstaller
+executables are widely flagged regardless of what they contain. If your antivirus
+quarantines the download, restore it from quarantine or add an exclusion — and
+please tell us which product flagged it, so we can submit it for reclassification.
+
+**Managed machines.** Corporate devices with AppLocker or similar policies may
+block unsigned installers outright, with no override. If you're on a work laptop
+and see no "Run anyway" option, that's why.
+
+Only download from this Releases page. We'll remove this section once Windows
+signing is in place.
 
 ---
 
