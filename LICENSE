@@ -1,0 +1,43 @@
+StitchBit — Proprietary Software License
+Copyright (c) 2026 Bitlitic LLC. All rights reserved.
+
+This repository distributes compiled releases of StitchBit ("the Software").
+The Software is proprietary and confidential to Bitlitic LLC. It is licensed,
+not sold.
+
+GRANT
+Subject to the End User License Agreement (see EULA.md), Bitlitic LLC grants you
+a personal, non-exclusive, non-transferable, revocable license to download,
+install and use unmodified official releases of the Software.
+
+RESTRICTIONS
+Except to the extent this restriction is unenforceable under applicable law, you
+may not:
+  (a) redistribute, resell, sublicense, rent, lease or host the Software, or make
+      it available to any third party;
+  (b) reverse engineer, decompile or disassemble the Software, or attempt to
+      derive its source code;
+  (c) modify the Software, or create derivative works based on it;
+  (d) remove, obscure or alter any proprietary notice; or
+  (e) circumvent, disable or interfere with any licensing, authentication,
+      metering or credit-accounting mechanism.
+
+NO OPEN SOURCE LICENSE
+No right to the Software's source code is granted by this repository or by the
+presence of any file within it. This is not an open source license. Nothing in
+this repository is offered under the terms of any OSI-approved license.
+
+THIRD-PARTY COMPONENTS
+The Software incorporates third-party components licensed under their own terms.
+Those components remain governed by their respective licenses, which take
+precedence over this LICENSE with respect to those components. See
+THIRD-PARTY-NOTICES.md.
+
+NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL BITLITIC LLC BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Full end-user terms: EULA.md

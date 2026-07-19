@@ -1,0 +1,25 @@
+# This is a PUBLIC distribution repo. Nothing secret or source-bearing belongs here.
+# Release binaries are published as GitHub Release assets, NOT committed here --
+# committing them (or tracking them via LFS) burns bandwidth quota and bloats clones.
+
+# Credentials — never, under any circumstance
+.env
+.env.*
+*.p12
+*.p8
+*.pfx
+*.pem
+*-firebase-adminsdk-*.json
+
+# Build artifacts: attach these to a Release instead of committing them
+*.dmg
+*.app
+*.msi
+*.exe
+*.AppImage
+*.deb
+*.rpm
+
+# OS noise
+.DS_Store
+Thumbs.db
